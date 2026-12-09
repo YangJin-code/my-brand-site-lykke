@@ -7,39 +7,39 @@
     },
     "header": {
         "menus": [
-            "About",
-            "Business",
-            "Sustainability",
-            "Projects",
-            "Contact",
-            "Newsroom"
+            "ABOUT US",
+            "SHOP",
+            "SPECIAL OFFER",
+            "SHOWROOM",
+            "REVIEW",
+            "SUPPORT"
         ]
     },
     "hero": {
         "slides": [
             {
-                "eyebrow": "VISION 2030",
+                "eyebrow": "A MOMENT OF COMFORT",
                 "title": [
-                    "Building trust through technology,",
-                    "setting tomorrow's standard"
+                    "Add a little extra space",
+                    "to your room"
                 ],
-                "desc": "From materials to finished products, HANGYEOL builds a solid foundation for industry."
+                "desc": "Form and material, proportion and detail. I design with the moments we encounter every day in mind."
             },
             {
-                "eyebrow": "GLOBAL NETWORK",
+                "eyebrow": "TIMELESS DESIGN",
                 "title": [
-                    "Across 14 countries,",
-                    "one promise of quality"
+                    "Timeless beauty",
+                    "that lasts"
                 ],
-                "desc": "Wherever we make it, the HANGYEOL standard stays the same."
+                "desc": "A timeless shape and natural materials. We create designs that stay with you longer than trends."
             },
             {
-                "eyebrow": "SUSTAINABILITY",
+                "eyebrow": "BALANCE OF LIFE",
                 "title": [
-                    "Choosing the right path,",
-                    "building a better future"
+                    "We consider the balance",
+                    "between space and everyday life"
                 ],
-                "desc": "Putting the environment and safety first is the HANGYEOL way."
+                "desc": "We incorporate designs that blend naturally into the space and comfort that considers everyday movement."
             }
         ]
     },
