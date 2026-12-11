@@ -74,28 +74,28 @@
         ]
     },
     "business": {
-        "title": "사업 영역",
-        "link": "주요 프로젝트 보기 →",
+        "title": "CATEGORY",
+        "link": "View All Products →",
         "items": [
             {
-                "name": "소재",
-                "desc": "고무·플라스틱 원료를 직접 배합해 부품의 기본 품질을 만듭니다."
+                "name": "Side Table",
+                "desc": "Join 380 Side table"
             },
             {
-                "name": "부품",
-                "desc": "자동차 실링·방진 부품을 국내외 완성차 업체에 공급합니다."
+                "name": "Sofa NO5.",
+                "desc": "NO5. Soft Goose 2600 Sofa(Leather)"
             },
             {
-                "name": "종합무역",
-                "desc": "14개국 네트워크로 원자재와 완제품을 안정적으로 연결합니다."
+                "name": "Hanger",
+                "desc": "Join system 960 5 Layers Shelf (magazine shelf)"
             },
             {
-                "name": "스포츠패션",
-                "desc": "글로벌 브랜드의 신발과 의류를 기획부터 생산까지 함께합니다."
+                "name": "Chair",
+                "desc": "New M-80 Chair (3 color)"
             },
             {
-                "name": "화학",
-                "desc": "친환경 소재와 정밀 화학 제품으로 다음 산업을 준비합니다."
+                "name": "M-80 Table",
+                "desc": "M-80 1800 Table"
             }
         ]
     },

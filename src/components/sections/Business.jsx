@@ -3,11 +3,16 @@ import './Business.css'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
 const businesses = [
-  { en: 'Materials', img: '/images/biz-1.png' },
-  { en: 'Components', img: '/images/biz-2.png' },
-  { en: 'General Trading', img: '/images/biz-3.png' },
-  { en: 'Sports Fashion', img: '/images/biz-4.png' },
-  { en: 'Chemical', img: '/images/biz-5.png' },
+  // { en: 'Materials', img: '/images/biz-1.png' },
+  // { en: 'Components', img: '/images/biz-2.png' },
+  // { en: 'General Trading', img: '/images/biz-3.png' },
+  // { en: 'Sports Fashion', img: '/images/biz-4.png' },
+  // { en: 'Chemical', img: '/images/biz-5.png' },
+  { en: 'Small Furniture', img: '/images/abiz-1.png' },
+  { en: 'Sofa', img: '/images/abiz-2.png' },
+  { en: 'Join System', img: '/images/abiz-3.png' },
+  { en: 'Small Furniture', img: '/images/abiz-4.png' },
+  { en: 'Desk / Table', img: '/images/abiz-5.png' },
 ]
 
 const Business = () => {
@@ -19,7 +24,8 @@ const Business = () => {
       <div className="inner">
 
         <SectionTitle
-          eyebrow="BUSINESS"
+          // eyebrow="BUSINESS"
+          eyebrow="SHOP"
           title={t('business.title')}
           linkText={t('business.link')}
           linkClass='sm'
