@@ -100,14 +100,14 @@
         ]
     },
     "sustain": {
-        "title": "The right path over the easy one: our pursuit of a better future continues",
+        "title": ["SALE EVENT",""],
         "items": [
-            "Social Contribution",
-            "Environment",
-            "Health & Safety",
-            "Ethics",
-            "Shared Growth",
-            "Talent Development"
+            "BLACK FRIDAY -50%",
+            "SOFA -17%",
+            "Clearance Sale -40%",
+            "SOFA -10%",
+            "BLACK FRIDAY -30%",
+            "SHOWROOM PROMOTION -15%"
         ],
         "goTo": "Go to slide {{num}}"
     },

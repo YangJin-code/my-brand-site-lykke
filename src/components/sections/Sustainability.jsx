@@ -3,14 +3,6 @@ import './Sustainability.css'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
 
-// const slides = [
-//   { img: '/images/sustain-1.jpg' },
-//   { img: '/images/sustain-2.jpg' },
-//   { img: '/images/sustain-3.jpg' },
-//   { img: '/images/project-1.jpg' },
-//   { img: '/images/news-1.png' },
-//   { img: '/images/news-3.png' },
-// ]
 const slides = [
   { img: '/images/asustain-1.png' },
   { img: '/images/asustain-2.png' },
@@ -69,7 +61,7 @@ const Sustainability = () => {
       <div className="inner">
 
         <SectionTitle
-          eyebrow="Sustainability"
+          eyebrow="SPECIAL OFFER"
           title={t('sustain.title', { returnObjects: true })}
         />
         <div className="slider">
