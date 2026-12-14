@@ -3,13 +3,22 @@ import './Sustainability.css'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
 
+// const slides = [
+//   { img: '/images/sustain-1.jpg' },
+//   { img: '/images/sustain-2.jpg' },
+//   { img: '/images/sustain-3.jpg' },
+//   { img: '/images/project-1.jpg' },
+//   { img: '/images/news-1.png' },
+//   { img: '/images/news-3.png' },
+// ]
 const slides = [
-  { img: '/images/sustain-1.jpg' },
-  { img: '/images/sustain-2.jpg' },
-  { img: '/images/sustain-3.jpg' },
-  { img: '/images/project-1.jpg' },
-  { img: '/images/news-1.png' },
-  { img: '/images/news-3.png' },
+  { img: '/images/asustain-1.png' },
+  { img: '/images/asustain-2.png' },
+  { img: '/images/asustain-3.png' },
+  { img: '/images/asustain-4.png' },
+  { img: '/images/asustain-5.png' },
+  { img: '/images/asustain-6.png' },
+
 ]
 
 const track = [...slides, ...slides]
