@@ -112,29 +112,29 @@
         "goTo": "Go to slide {{num}}"
     },
     "projects": {
-        "title": "Key Projects",
-        "link": "View key projects →",
+        "title": "EXPERIENCE GALLERY",
+        "link": "Store Information →",
         "button": "Learn more →",
         "items": [
             {
-                "name": "North America Plant 2",
-                "meta": "Overseas · 2026",
-                "title": "Faster, closer to our customers",
-                "desc": "Our second production base for the North American market. Local production cut lead times in half."
+                "name": "Su Ji",
+                "meta": "1st Floor, 106 Gogi-ro, Suji-gu, Yongin-si, Gyeonggi-do",
+                "title": "LYKK Su Ji Showroom",
+                "desc": "Experience spaces that blend naturally into everyday life and the moments when furniture harmonizes with the environment."
             },
             {
-                "name": "Smart Factory Transition",
-                "meta": "Korea · 2025",
-                "title": "A factory run on data",
-                "desc": "Real-time monitoring on every line at Changwon Plant 1 cut the defect rate by 30%."
+                "name": "Seo Gyo",
+                "meta": "1-2F, 14 Donggyo-ro 22-gil, Mapo-gu, Seoul",
+                "title": "LYKK Seo Gyo Showroom",
+                "desc": "A special moment of discovering your taste, meeting designs that complete your own lifestyle."
             }
         ]
     },
     "recruit": {
-        "title": "We're looking for people and partners to grow with",
-        "desc": "Find job openings and business inquiries right below.",
-        "careers": "Careers →",
-        "contact": "Business Inquiry →"
+        "title": "Feel true happiness in your space with LYKKE",
+        "desc": "We will help complete your space through a detailed consultation. You can check it directly through the consultation inquiry below.",
+        "careers": "Log In / Sign Up →",
+        "contact": "Consultation Inquiries →"
     },
     "news": {
         "title": "Newsroom",

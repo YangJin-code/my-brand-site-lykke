@@ -4,8 +4,8 @@ import SectionTitle from '../common/SectionTitle'
 import { useTranslation } from 'react-i18next'
 import Button from '../common/Button'
 const projectImage = [
-  { img: '/images/project-1.jpg' },
-  { img: '/images/news-1.png' }
+  { img: '/images/aroomsuzi.png' },
+  { img: '/images/aroomsego.png' }
 ]
 const Projects = () => {
   const { t } = useTranslation()
@@ -15,7 +15,7 @@ const Projects = () => {
       <div className="inner">
 
         <SectionTitle
-          eyebrow="PROJECTS"
+          eyebrow="SHOWROOM"
           title={t('projects.title')}
           linkText={t('projects.link')}
           linkClass='sm'
