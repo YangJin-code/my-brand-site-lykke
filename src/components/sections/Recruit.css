@@ -1,0 +1,25 @@
+.recruit {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(/images/cta-bg.svg) center / cover;
+    color: #fff;
+    text-align: center;
+    height: 460px;
+
+}
+
+.recruit h2 {
+  font-size: 44px;
+  line-height: 1.25;
+}
+
+.recruit p {
+  margin-top: 18px;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.recruit .buttons {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 50px;
+}
