@@ -59,7 +59,7 @@ const About = () => {
             ))}
           </div>
         </div>
-        <ul className={inView ? 'stats in-view' : 'stats'} ref={statsRef} >
+        {/* <ul className={inView ? 'stats in-view' : 'stats'} ref={statsRef} >
           {stats.map((item, index) => (
             <li key={item.label} className='reveal' style={{ '--delay': `${index * GAP}ms` }}>
               <CountUp end={item.num} start={inView} delay={index * GAP} />
@@ -67,7 +67,7 @@ const About = () => {
               <div className='label'>{item.label}</div>
             </li>
           ))}
-        </ul>
+        </ul> */}
       </div>
     </section>
   )

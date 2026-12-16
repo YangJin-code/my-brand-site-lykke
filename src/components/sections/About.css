@@ -1,3 +1,16 @@
+.about::after  {
+    display: block;
+    content: "";
+    position: absolute;
+    width: 50%;
+    background-color: #a3a3a3;
+    height: 300px;
+    left: 0;
+    top: 50%;
+    z-index: -1;
+    transform: translateY(-50%);
+    border-radius: 0 150px 150px 0;
+}
 .about .top {
     display: flex;
     justify-content: space-between;
