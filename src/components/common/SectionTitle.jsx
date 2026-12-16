@@ -12,7 +12,7 @@ const SectionTitle = ({ eyebrow, title, linkText ,linkClass }) => {
             <span key={i}>{line}</span>
           ))}
         </h2>
-        {linkText && <Button  children={linkText} className={linkClass}/>}
+        {/* {linkText && <Button  children={linkText} className={linkClass}/>} */}
       </div>
     </div>
   )
