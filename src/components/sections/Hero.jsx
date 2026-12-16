@@ -2,18 +2,17 @@ import React, { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import './Hero.css'
 const images = ['/images/aback1.png', '/images/aback2.png', '/images/aback3.png']
+import useLoopSlider from '../../hooks/useLoopSlider'
 const DELAY = 5000
 
 const Hero = () => {
   const { t } = useTranslation()
   const slides = t('hero.slides', { returnObjects: true })
-  const [current, setCurrent] = useState(0)
+  const {current,goNext,goPrev}= useLoopSlider(slides.length)
+ 
   const [isPlaying, setIsPlaying] = useState(true)
 
-  const goNext = () => setCurrent((prev) => (prev + 1) % slides.length)
-  const goPrev = () => setCurrent((prev) => ((prev - 1 + slides.length)) % slides.length)
-
-
+ 
   useEffect(() => {
     if (!isPlaying) return
 
