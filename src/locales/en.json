@@ -137,12 +137,12 @@
         "contact": "Consultation Inquiries →"
     },
     "news": {
-        "title": "Newsroom",
-        "link": "View all →",
+        "title": "BEST REVIEW",
+        "link": "View all review →",
         "types": {
-            "press": "Press Release",
-            "video": "Videos",
-            "magazine": "Magazine"
+            "press": "BEST REVIEW",
+            "video": "BEST REVIEW",
+            "magazine": "BEST REVIEW"
         }
     },
     "footer": {

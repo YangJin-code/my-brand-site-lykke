@@ -137,12 +137,12 @@
         "contact": "상담 문의 →"
     },
     "news": {
-        "title": "홍보 센터",
-        "link": "전체 보기 →",
+        "title": "BEST REVIEW",
+        "link": "리뷰 전체 보기 →",
         "types": {
-            "press": "보도자료",
-            "video": "홍보영상",
-            "magazine": "사보"
+            "press": "BEST REVIEW",
+            "video": "BEST REVIEW",
+            "magazine": "BEST REVIEW"
         }
     },
     "footer": {

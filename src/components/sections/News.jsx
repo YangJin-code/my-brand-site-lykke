@@ -4,14 +4,14 @@ import { useTranslation } from 'react-i18next'
 import useLoopSlider from '../../hooks/useLoopSlider'
 import SectionTitle from '../common/SectionTitle'
 const news = [
-  { type: 'press', img: '/images/news-1.png' },
-  { type: 'video', img: '/images/news-2.png' },
-  { type: 'magazine', img: '/images/news-3.png' },
-  { type: 'press', img: '/images/news-1.png' },
-  { type: 'video', img: '/images/news-2.png' },
-  { type: 'magazine', img: '/images/news-3.png' },
-  { type: 'press', img: '/images/news-1.png' },
-  { type: 'video', img: '/images/news-2.png' },
+  { type: 'press', img: '/images/areview-1.png' },
+  { type: 'press', img: '/images/areview-2.png' },
+  { type: 'press', img: '/images/areview-3.png' },
+  { type: 'press', img: '/images/areview-4.png' },
+  { type: 'press', img: '/images/areview-5.png' },
+  { type: 'press', img: '/images/areview-1.png' },
+  { type: 'press', img: '/images/areview-2.png' },
+  { type: 'press', img: '/images/areview-3.png' },
 ]
 const track = [...news, ...news]
 const News = () => {
@@ -23,7 +23,7 @@ const News = () => {
     <section className='section news' id='news'>
       <div className="inner">
         <SectionTitle
-          eyebrow="PR CENTER"
+          eyebrow="REVIEW"
           title={t('news.title')}
           linkText={t('news.link')}
           linkClass="sm"
