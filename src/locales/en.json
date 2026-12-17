@@ -147,19 +147,18 @@
     },
     "footer": {
         "menus": [
-            "About",
-            "Business",
-            "History",
-            "Sustainability",
-            "Projects",
-            "Newsroom",
-            "Contact"
+            "About us",
+            "Shop",
+            "Special Offer",
+            "Showroom",
+            "Review",
+            "Support"
         ],
         "familySites": [
-            "HANGYEOL Materials",
-            "HANGYEOL Mobility",
-            "HANGYEOL Energy",
-            "HANGYEOL Digital"
+            "LYKKE HOME",
+            "LYKKE STUDIO",
+            "LYKKE STAY",
+            "LYKKE MAGAZINE"
         ],
         "address": "12F HANGYEOL Tower, 00 Sejong-daero, Jung-gu, Seoul · CEO Kim Hangyeol · Business Reg. No. 000-00-00000",
         "privacy": "Privacy Policy",
