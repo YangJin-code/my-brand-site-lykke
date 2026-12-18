@@ -11,6 +11,7 @@
 }
 .footer .logo {
     color: #fff;
+    opacity: 0.5;
 }
 .footer .logo .mark span+span{
     background-color: #8d8d8d;
@@ -98,7 +99,21 @@
     right: 40px;
     bottom: 40px;
     opacity: 0;
+    background-color: var(--point);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    color:#fff;
+    border-radius: 50%;
+    box-shadow:0 0 5px #00000025;
+    transition: transform .3s,opacity.3s;
+    transform: translateY(10px);
+    opacity: 0;
 }
 .top-btn.show{
+    transform: translateY(0px);
     opacity: 1;
 }

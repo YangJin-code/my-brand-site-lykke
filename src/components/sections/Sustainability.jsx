@@ -3,7 +3,7 @@ import './Sustainability.css'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
 import useLoopSlider from '../../hooks/useLoopSlider'
-
+import useInView from '../../hooks/useInView.js'
 const slides = [
   { img: '/images/asustain-1.png' },
   { img: '/images/asustain-2.png' },
@@ -11,7 +11,6 @@ const slides = [
   { img: '/images/asustain-4.png' },
   { img: '/images/asustain-5.png' },
   { img: '/images/asustain-6.png' },
-
 ]
 
 const track = [...slides, ...slides]
@@ -28,8 +27,12 @@ const Sustainability = () => {
   const { t } = useTranslation()
   const titles = t('sustain.items', { returnObjects: true })
 
-
-
+  const [sliderRef, inView] = useInView(0.4)
+  useEffect(() => {
+    if (!isPlaying || !inView) return // 아직 안 왔으면 타이머를 만들지 않음
+    const timer = setInterval(goPrev, DELAY)
+    return () => clearInterval(timer)
+  }, [isPlaying, inView, current])
 
   const goTo = (index) => {
     const other = index + slides.length
@@ -56,7 +59,7 @@ const Sustainability = () => {
           eyebrow="SPECIAL OFFER"
           title={t('sustain.title', { returnObjects: true })}
         />
-        <div className="slider">
+        <div className="slider" ref={sliderRef}>
           <ul className="slides">
             {track.map((slide, index) => {
               const offset = getOffset(index, current)

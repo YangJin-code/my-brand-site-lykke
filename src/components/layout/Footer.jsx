@@ -3,7 +3,7 @@ import './Footer.css'
 import Logo from '../common/Logo'
 import { useTranslation } from 'react-i18next'
 
-const menuIds = ['about', 'business', 'about', 'sustain', 'projects', 'news', 'contact']
+const menuIds = ['about', 'business', 'about', 'sustain', 'projects','recruit','news'  ]
 
 const Footer = () => {
   const [isOpen, setIsOpen] = useState(false)
@@ -73,7 +73,7 @@ const Footer = () => {
           <address>
             {t('footer.address')}
             <br />
-                  T. 02-000-0000 · E. lykke@lykke.co.kr
+                  T. 02-000-0000 · E. contact@hangyeol.co.kr
           </address>
           <div className="policy">
             <a href="#" className="strong">{t('footer.privacy')}</a>
@@ -84,7 +84,9 @@ const Footer = () => {
           {t('footer.copy')}
         </p>
       </div>
-      <a href="#top" className={showTop? 'top-btn show':'top-btn'}>
+      <a href="#top"
+      onClick={scrollToTop}
+      className={showTop? 'top-btn show':'top-btn'}>
         TOP
       </a>
     </footer>

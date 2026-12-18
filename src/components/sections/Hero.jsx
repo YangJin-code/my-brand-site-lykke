@@ -61,7 +61,7 @@ const Hero = () => {
             <button type='button' onClick={goPrev} aria-level={t('common.prev')}> ‹ </button>
             <button type='button' onClick={goNext} aria-level={t('common.next')}> › </button>
           </div>
-          <div className="scroll">SCROLL ↓</div>
+          <div className="scroll">SCROLL <span>↓</span></div>
         </div>
       </div>
     </section>
