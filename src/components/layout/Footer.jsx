@@ -47,7 +47,7 @@ const Footer = () => {
           <Logo/>
           <div className={isOpen? 'family open':'family'}>
             <button type='button' onClick={()=>setIsOpen(!isOpen)}>
-              FAMILY SITE <span className="arrow">⌄</span>
+              FAMILY SITE <span className="arrow"></span>
             </button>
             {isOpen && (
               <ul>
