@@ -44,11 +44,13 @@
         ]
     },
     "about": {
-        "title": "A standard in manufacturing and technology since 1998",
+        "title": "Less, But Complete",
+        "subtitle": "Less, but complete.",
         "button": "Our History →",
         "desc": [
-            "Starting with automotive parts machining, HANGYEOL has grown into materials, mobility, energy and digital businesses.",
-            "No matter how much we grow, our first principle stays the same: the promised quality, on the promised date."
+            "LYKKE eliminates unnecessary decoration and complexity, focusing on the product's essential function and usability.",
+            "Rather than what to add, for what purpose do we exist",
+            "LYKKE's designs always begin with that question."
         ],
         "stats": [
             {
@@ -160,9 +162,9 @@
             "LYKKE STAY",
             "LYKKE MAGAZINE"
         ],
-        "address": "12F HANGYEOL Tower, 00 Sejong-daero, Jung-gu, Seoul · CEO Kim Hangyeol · Business Reg. No. 000-00-00000",
+        "address": "12F HANGYEOL Tower, 00 Sejong-daero, Jung-gu, Seoul1-2F, 14 Donggyo-ro 22-gil, Mapo-gu, Seoul (Seogyo-dong) · CEO Kim Youngmok · Business Reg. No. 692-86-01855",
         "privacy": "Privacy Policy",
         "terms": "Terms of Use",
-        "copy": "© 2026 HANGYEOL. All rights reserved. (Fictional company for class)"
+        "copy": "© 2026 LYKKE. All Rights Reserved. Less, But Complete. (Fictional company for class)"
     }
 }

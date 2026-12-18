@@ -1,4 +1,4 @@
-.about::after  {
+/* .about::after  {
     display: block;
     content: "";
     position: absolute;
@@ -14,7 +14,7 @@
 .about .top {
     display: flex;
     justify-content: space-between;
-    /* align-items: center; */
+    
 }
 .about .desc {
     padding: 20px;
@@ -46,4 +46,137 @@
 }
 .about .stats .label {
 color: #6b6b6b;
+} */
+
+
+.about {
+    overflow: hidden;
+    padding: 120px 0;
 }
+
+.about .about-layout {
+    display: grid;
+    grid-template-columns: 675px 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+/* 왼쪽 이미지 영역 */
+.about .image-wrap {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 422px;
+}
+
+/* 소파 이미지 */
+.about .image-wrap img {
+    position: relative;
+    z-index: 2;
+
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+/* 이미지 뒤쪽 베이지색 장식 */
+.about .about-band {
+    position: absolute;
+    z-index: 0;
+
+    top: 50%;
+    left: calc(-1 * (max(0px, (100vw - 1440px) / 2) + 20px));
+    transform: translateY(-50%);
+
+    width: calc(100% + max(0px, (100vw - 1440px) / 2) + 20px);
+    height: 90px;
+
+    background-color: #e8e1d5;
+    border-radius: 0 50px 50px 0;
+}
+
+/* 오른쪽 텍스트 */
+.about .about-content {
+    position: relative;
+    z-index: 2;
+}
+
+.about .about-content .section-title {
+    margin-bottom: 8px;
+}
+
+.about .about-content .section-title .eyebrow {
+    margin-bottom: 12px;
+}
+
+.about .about-content .section-title h2 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+}
+
+.about .about-subtitle {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 28px;
+}
+
+.about .desc {
+    max-width: 520px;
+    padding: 0;
+}
+
+.about .desc p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #666;
+    margin-bottom: 18px;
+}
+
+/* 태블릿 */
+@media (max-width: 1100px) {
+    .about .about-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .about .image-wrap {
+        height: 350px;
+    }
+}
+
+/* 모바일 */
+@media (max-width: 768px) {
+    .about {
+        padding: 80px 0;
+    }
+
+    .about .about-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .about .image-wrap {
+        height: auto;
+        aspect-ratio: 675 / 422;
+    }
+
+    .about .about-band {
+        left: -20px;
+        width: calc(100% + 20px);
+        height: 65px;
+    }
+
+    .about .about-content .section-title h2 {
+        font-size: 30px;
+    }
+
+    .about .desc {
+        max-width: 100%;
+    }
+}
+
+

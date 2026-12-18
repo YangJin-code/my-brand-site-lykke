@@ -45,20 +45,46 @@ const About = () => {
   return (
     <section className='section about' id='about'>
       <div className="inner">
-        <div className="top">
+        {/* <div className="image-wrap">
+          <img src="/images/about-sofa.png" alt="about-sofa" />
+
+        </div>
           <div>
             <SectionTitle
               eyebrow="ABOUT US"
               title={title}
               linkText={t('about.button')}
+            /> */}
+        <div className="about-layout">
+
+          {/* 왼쪽 이미지 */}
+          <div className="image-wrap">
+            <div className="about-band"></div>
+
+            <img
+              src="/images/about-sofa.png"
+              alt="LYKKE sofa"
             />
           </div>
+
+          {/* 오른쪽 텍스트 */}
+          <div className="about-content">
+
+            <SectionTitle
+              eyebrow="ABOUT US"
+              title={title}
+            />
+
+            <h3 className="about-subtitle">
+              {t('about.subtitle')}
+            </h3>
+
           <div className="desc">
             {desc.map((line) => (
               <p key={line}>{line}</p>
             ))}
           </div>
-        </div>
+          </div>
         {/* <ul className={inView ? 'stats in-view' : 'stats'} ref={statsRef} >
           {stats.map((item, index) => (
             <li key={item.label} className='reveal' style={{ '--delay': `${index * GAP}ms` }}>
@@ -68,6 +94,7 @@ const About = () => {
             </li>
           ))}
         </ul> */}
+        </div>
       </div>
     </section>
   )
