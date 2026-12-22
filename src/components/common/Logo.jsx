@@ -21,7 +21,7 @@ const Logo = ({ isScrolled }) => {
                 {/* <span/>
                 <span/> */}
                 <img
-                    src={isScrolled ? "/images/alogob.png" : "/images/alogow.png"}
+                    src={isScrolled ? "/images/alogog.png" : "/images/alogow.png"}
                     alt="LYKKE"
                     className="logo-img"
                 />

@@ -11,8 +11,9 @@
             "SHOP",
             "SPECIAL OFFER",
             "SHOWROOM",
-            "REVIEW",
-            "SUPPORT"
+            "SUPPORT",
+            "REVIEW"
+            
         ]
     },
     "hero": {
