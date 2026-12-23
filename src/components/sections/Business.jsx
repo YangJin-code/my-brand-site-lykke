@@ -3,11 +3,6 @@ import './Business.css'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
 const businesses = [
-  // { en: 'Materials', img: '/images/biz-1.png' },
-  // { en: 'Components', img: '/images/biz-2.png' },
-  // { en: 'General Trading', img: '/images/biz-3.png' },
-  // { en: 'Sports Fashion', img: '/images/biz-4.png' },
-  // { en: 'Chemical', img: '/images/biz-5.png' },
   { en: 'Small Furniture', img: '/images/abiz-1.png' },
   { en: 'Sofa', img: '/images/abiz-2.png' },
   { en: 'Join System', img: '/images/abiz-3.png' },
@@ -24,8 +19,7 @@ const Business = () => {
       <div className="inner">
 
         <SectionTitle
-          // eyebrow="BUSINESS"
-          eyebrow="SHOP"
+          eyebrow="BUSINESS"
           title={t('business.title')}
           linkText={t('business.link')}
           linkClass='sm'
@@ -36,7 +30,12 @@ const Business = () => {
             className={index==activeIndex? 'active':''}
             onMouseEnter={()=>setActiveIndex(index)}
             key={item.en}>
+              
               <img src={item.img} alt={item.en} />
+              <span className="num">
+                {String(index+1).padStart(2,'0')}
+              </span>
+              <span className='icon'/>
               <div className="text">
                 <p>{item.en}</p>
                 <h3>{texts[index].name}</h3>
