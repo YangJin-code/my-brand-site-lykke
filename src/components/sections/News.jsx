@@ -48,7 +48,7 @@ const News = () => {
               )
             })}
           </ul>
-          </div>
+        </div>
           <div className="arrows">
             <button type="button" onClick={goPrev} aria-label={t('common.prev')}>←</button>
             <button type="button" onClick={goNext} aria-label={t('common.next')}>→</button>
