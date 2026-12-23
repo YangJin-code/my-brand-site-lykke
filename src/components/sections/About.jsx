@@ -80,8 +80,8 @@ const About = () => {
             </h3>
 
           <div className="desc">
-            {desc.map((line) => (
-              <p key={line}>{line}</p>
+            {desc.map((line, index) => (
+              <p key={index}>{line}</p>
             ))}
           </div>
           </div>
