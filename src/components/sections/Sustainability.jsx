@@ -69,8 +69,8 @@ const Sustainability = () => {
                 <li key={index}
                   className={isCenter ? 'active' : ''}
                   style={{
-                    transform: `translate(${offset * SLIDE_W}px, ${isCenter ? 0 : 80}px)`,
-                    transition: Math.abs(offset) > 2 ? 'none' : undefined
+                    transform: `translate(calc(${offset} * var(--slide-w)), ${isCenter ? '0px' : 'var(--slide-y)'})`,
+                    transition: Math.abs(offset) > 2 ? 'none' : undefined,
                   }}
 
                 >
@@ -83,6 +83,8 @@ const Sustainability = () => {
               )
             })}
           </ul>
+          <div className='nav-wrap'>
+
           <button
             type='button'
             className='nav prev'
@@ -112,6 +114,8 @@ const Sustainability = () => {
 
             </button>
           </div>
+          </div>
+
         </div>
       </div>
     </section>

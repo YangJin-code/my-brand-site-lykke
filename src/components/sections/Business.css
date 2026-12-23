@@ -62,6 +62,32 @@
     padding-top: 15px;
 }
 
+.business .cards li .num,
+.business .cards li .icon {
+    display: none;
+}
+
+.business .cards li::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.75) 0%,
+        rgba(0, 0, 0, 0.212) 30%,
+        rgba(0, 0, 0, 0.014) 40%,
+        rgba(0, 0, 0, 0) 60%
+    );
+}
+.business .cards li .num,
+.business .cards li .icon,
+.business .cards .text {
+    z-index: 1;
+}
+
 @media (max-width:1440px) {
 
     .business .cards {
@@ -103,7 +129,75 @@
 }
 
 @media (max-width:1024px) {
-    .business .cards{
+    .business .cards {
         flex-direction: column;
+        height: auto;
+    }
+
+    .business .cards li .num,
+    .business .cards li .icon {
+        display: block;
+        position: absolute;
+        z-index: 1;
+        color:#fff;
+        font-size: 13px;
+    }
+    .business .cards li .num {
+        top:20px;
+        left: 20px;
+    }
+    .business .cards li .icon {
+        top: 20px;
+        right: 20px;
+    }
+    .business .cards li .icon::after {
+        content:"-"
+    }
+    .business .cards li.active .icon::after {
+        content:"+"
+
+    }
+    .business .cards li{
+        height: 76px;
+        transition:  height 0.5s;
+        flex: none;
+    }
+    .business .cards li:after{
+        content:"";
+        position: absolute;
+        inset: 0;
+        background:
+         linear-gradient(rgba(49, 49, 49, 0.301), rgba(0, 0, 0, 0.92));
+
+    }
+    .business .cards .text{
+        z-index: 1;
+        left: 52px;
+        right: 56px;
+        top: 18px;
+        bottom: auto;
+        display: flex;
+        flex-direction: column;
+    }
+    .business .cards li.active{
+        flex: none;
+        height: 280px;
+    }
+    .business .cards li.active .text{
+        left: 20px;
+        right: 20px;
+        top: auto;
+        bottom: 24px;
+    }
+    .business .cards li .text h3{
+        order: -1;
+    }
+    .business .cards .text p:first-child{
+        font-size: 12px;
+    }
+    .business .cards li.active .text h3{
+        font-size: 26px;
+        margin: 4px 0;
+        order: 0;
     }
 }
