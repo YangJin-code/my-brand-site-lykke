@@ -195,4 +195,9 @@
         height: 32px;
         font-size: 11px;
     }
+        .hero h1{
+        font-size: 30px;
+        margin: 19px 0 20px;
+
+    }
 }

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import React, { useEffect, useState ,useRef} from 'react'
 import './Sustainability.css'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
@@ -26,7 +26,7 @@ const Sustainability = () => {
   const [isPlaying, setIsPlaying] = useState(true)
   const { t } = useTranslation()
   const titles = t('sustain.items', { returnObjects: true })
-
+  const startX = useRef(0)      
   const [sliderRef, inView] = useInView(0.4)
   useEffect(() => {
     if (!isPlaying || !inView) return // 아직 안 왔으면 타이머를 만들지 않음
@@ -40,16 +40,16 @@ const Sustainability = () => {
 
     setCurrent(near)
   }
+  const onPointerDown = (e) => { startX.current = e.clientX }
+  const onPointerUp = (e) => {
+    const diff = e.clientX - startX.current
+
+    if (diff < -50) goNext();
+    if (diff > 50) goPrev();
 
 
-  useEffect(() => {
-    if (!isPlaying) return
+  }
 
-    const timer = setInterval(goPrev, DELAY)
-
-    return () => clearInterval(timer)
-
-  }, [isPlaying, current])
 
   return (
     <section className='section sustain' id="sustain">
@@ -59,7 +59,7 @@ const Sustainability = () => {
           eyebrow="SPECIAL OFFER"
           title={t('sustain.title', { returnObjects: true })}
         />
-        <div className="slider" ref={sliderRef}>
+        <div className="slider" ref={sliderRef}  onPointerDown={onPointerDown} onPointerUp={onPointerUp}>
           <ul className="slides">
             {track.map((slide, index) => {
               const offset = getOffset(index, current)
@@ -74,8 +74,8 @@ const Sustainability = () => {
                   }}
 
                 >
-                  <img src={slide.img} alt={title} />
-                  <a href="#" className='label'>
+                  <img src={slide.img} alt={title} draggable={false}/>
+                  <a href="#" className='label' draggable={false}>
                     <span className="arrow">↗</span>
                     <strong>{title}</strong>
                   </a>
