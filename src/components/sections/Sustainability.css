@@ -132,6 +132,15 @@
 
   .sustain .slider {
     height: 420px;
+    cursor: grab;
+    touch-action: pan-y;
+    /* 휴대폰에서 옆으로 밀기 */
+    user-select: none;
+    /* 글자 선택 막기 */
+  }
+
+  .sustain .slider:active {
+    cursor: grabbing;
   }
 
   .sustain .slider li {
