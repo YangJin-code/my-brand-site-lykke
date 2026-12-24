@@ -1,4 +1,4 @@
-import React, { useTransition } from 'react'
+import React, { useRef, useTransition } from 'react'
 import './News.css'
 import { useTranslation } from 'react-i18next'
 import useLoopSlider from '../../hooks/useLoopSlider'
@@ -17,7 +17,19 @@ const track = [...news, ...news]
 const News = () => {
   const { t } = useTranslation()
 
-  const { goNext, goPrev, getOffset } = useLoopSlider(track.length)
+  const { goNext, goPrev, getOffset, current } = useLoopSlider(track.length)
+  const progress = ((current % news.length) + 1) / news.length * 100
+  const startX = useRef(0)
+
+  const onPointerDown = (e) => { startX.current = e.clientX }
+  const onPointerUp = (e) => {
+    const diff = e.clientX - startX.current
+
+    if (diff < -50) goNext();
+    if (diff > 50) goPrev();
+
+
+  }
 
   return (
     <section className='section news' id='news'>
@@ -28,7 +40,7 @@ const News = () => {
           linkText={t('news.link')}
           linkClass="sm"
         />
-        <div className="viewport">
+        <div className="viewport" onPointerDown={onPointerDown} onPointerUp={onPointerUp}>
           <ul className="cards">
             {track.map((item, index) => {
               const offset = getOffset(index)
@@ -49,10 +61,15 @@ const News = () => {
             })}
           </ul>
         </div>
-          <div className="arrows">
-            <button type="button" onClick={goPrev} aria-label={t('common.prev')}>←</button>
-            <button type="button" onClick={goNext} aria-label={t('common.next')}>→</button>
-          </div>
+        <div className="arrows">
+          <button type="button" onClick={goPrev} aria-label={t('common.prev')}>←</button>
+          <button type="button" onClick={goNext} aria-label={t('common.next')}>→</button>
+        </div>
+        <div className="progress">
+          <span style={{ width: `${progress}%` }} />
+        </div>
+
+
       </div>
     </section>
   )

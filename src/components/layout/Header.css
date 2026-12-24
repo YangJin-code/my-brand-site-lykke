@@ -314,4 +314,7 @@
     .header.scrolled .inner {
         height: 60px;
     }
+    .header .lang button{
+        font-size: 14px;
+    }
 }
