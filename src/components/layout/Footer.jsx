@@ -73,7 +73,7 @@ const Footer = () => {
           <address>
             {t('footer.address')}
             <br />
-                  T. 02-000-0000 · E. contact@hangyeol.co.kr
+                  T. 02-000-0000 · E. contact@lykke.co.kr
           </address>
           <div className="policy">
             <a href="#" className="strong">{t('footer.privacy')}</a>
