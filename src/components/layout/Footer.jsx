@@ -3,7 +3,7 @@ import './Footer.css'
 import Logo from '../common/Logo'
 import { useTranslation } from 'react-i18next'
 
-const menuIds = ['about', 'business', 'about', 'sustain', 'projects','recruit','news'  ]
+const menuIds = ['about', 'business', 'sustain', 'projects','recruit','news'  ]
 
 const Footer = () => {
   const [isOpen, setIsOpen] = useState(false)

@@ -19,7 +19,7 @@ const Business = () => {
       <div className="inner">
 
         <SectionTitle
-          eyebrow="BUSINESS"
+          eyebrow="SHOP"
           title={t('business.title')}
           linkText={t('business.link')}
           linkClass='sm'
